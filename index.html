@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be Mine? ❤️</title>
+    <!-- Google Fonts: Playfair Display for Serifs and Poppins for Sans-Serif -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="heart-container"></div>
+
+    <main class="container">
+        <!-- New Welcome Screen -->
+        <div class="glass-card" id="welcome-screen">
+            <div class="personal-photo-container">
+                <div class="photo-frame">
+                    <!-- USER: Replace 'your-photo.jpg' with your actual photo filename -->
+                    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=500&auto=format&fit=crop"
+                        alt="Personal Photo" id="personal-photo">
+                </div>
+            </div>
+            <div class="heart-pulse-container">
+                <i class="fas fa-heart heart-main pulse"></i>
+            </div>
+            <h1 class="welcome-title">Happy Valentine's Day! ❤️</h1>
+            <p>Today is a day for love and magic...</p>
+            <div class="floating-photos">
+                <!-- Using placeholder icons/designs for a 'photo-like' feel without external dependencies -->
+                <div class="mini-photo"><i class="fas fa-magic"></i></div>
+                <div class="mini-photo"><i class="fas fa-envelope"></i></div>
+                <div class="mini-photo"><i class="fas fa-gift"></i></div>
+                <div class="mini-photo"><i class="fas fa-music"></i></div>
+            </div>
+            <button id="start-btn" class="btn primary">Discover Your Message ✨</button>
+        </div>
+
+        <div class="glass-card hidden" id="proposal-card">
+            <div class="emoji-container">
+                <div class="main-emoji-display pulse">🧸❤️🧸</div>
+            </div>
+
+            <h1 id="main-heading" class="typewriter">Will you be my Valentine?</h1>
+            <p id="sub-text">I've been wanting to ask you this for a while...</p>
+
+            <div class="btn-group">
+                <button id="yes-btn" class="btn primary">YES! ❤️</button>
+                <button id="no-btn" class="btn secondary">No 😢</button>
+            </div>
+        </div>
+
+        <div class="glass-card hidden" id="celebration-card">
+            <div class="emoji-container">
+                <div class="celebration-emoji-display">💃🕺✨💋</div>
+            </div>
+            <h1>YAYYY! I love you! ❤️</h1>
+            <p>You've made me the happiest person alive!</p>
+            <div class="date-info">
+                <span><i class="fas fa-calendar-alt"></i> February 14th, 2026</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Canvas Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
